@@ -206,3 +206,5 @@ Baba Farid College of Engineering and Technology, Punjab
 ##  License
 
 MIT License — free to use for academic and commercial purposes.
+
+# Customer-Segmentation-using-K-Means-
