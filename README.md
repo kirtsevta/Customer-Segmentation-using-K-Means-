@@ -198,7 +198,7 @@ Based on this project, be ready for:
 
 ##  Author
 
-**Kirtan** — BCA Final Year | AI & ML Specialisation  
+**Kirtan** — BCA  Pre Final Year | AI & ML Specialisation  
 Baba Farid College of Engineering and Technology, Punjab
 
 ---
